@@ -4,6 +4,8 @@ A bar widget that shows the active macOS Focus and opens a popout to switch it.
 
 ![The Focus widget](preview.png)
 
+![The Focus popout](popout.png)
+
 ## What it shows
 - Bar icon: one symbol per Focus (briefcase for Work, moon for Do Not Disturb, and so on; unknown Focus modes fall back to the symbol macOS reports, then a moon). Accent colour while a Focus is on, dimmed when none is on, warning colour when the state cannot be read. The tooltip names the Focus (or the error).
 - Popout: one row per Focus mode with a checkmark on the active one, and a "Turn off Focus" row while one is active. Click a row to switch.
