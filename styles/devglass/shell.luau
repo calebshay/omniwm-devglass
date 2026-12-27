@@ -37,6 +37,7 @@ return {
             { id = "prs", widget = "github-alerts" },
             { id = "agents", widget = "agents" },
             { id = "meetings", widget = "meetings" },
+            { id = "timer", widget = "timer" },
         },
     },
     priority = {

@@ -10,7 +10,7 @@ Liquid-glass full-width bar and notch island for developers: monospace type, coo
 
 ## What it changes
 
-A full-width, transparent bar made of glass capsules, with a notch island in the middle. The bar shows workspaces (with a badge for Herdr agents waiting on you or working), GitHub pull requests, scratchpads, Focus mode, system stats and the usual status items. The island is a fork of Lake's: it plays music, shows GitHub alerts, upcoming meetings from your calendar, and the state of coding agents running in Herdr. Popouts share one glass look.
+A full-width, transparent bar made of glass capsules, with a notch island in the middle. The bar shows workspaces (with a badge for Herdr agents waiting on you or working), GitHub pull requests, scratchpads, Focus mode, system stats and the usual status items. The island is a fork of Lake's: it plays music, shows GitHub alerts, upcoming meetings from your calendar, a timer, and the state of coding agents running in Herdr. Popouts share one glass look.
 
 Some widgets are optional and are not placed in the bar by default. To use Tailscale, add both `tailscale-data` and `tailscale` to a lane in your `shell.luau`; for Time Machine add `timemachine-data` and `timemachine`. The `-data` widget supplies the state and the other one draws it, so one without the other shows nothing. `scratchpad-reveal` is optional too: it needs a window rule that parks the Google Meet picture-in-picture window in a scratchpad (see its README).
 
@@ -18,7 +18,7 @@ Some widgets are optional and are not placed in the bar by default. To use Tails
 
 - Click the island to expand it, hover for a preview, Escape or an outside click to close it.
 - Pill sheen: `sheen`, `sheenStrength`, `sheenBands`, `sheenAngle` and `sheenSpeed` on `lpill` and `rpill`.
-- Meetings, GitHub alerts, Music and Agents have their own options in the island's settings.
+- Meetings, Timer, GitHub alerts, Music and Agents have their own options in the island's settings.
 
 ### What each widget needs
 
