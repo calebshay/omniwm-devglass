@@ -2,6 +2,8 @@
 
 A glass capsule drawn behind the leading lane of the bar, running from the screen edge to the notch.
 
+![The left pill with the Apple menu and workspaces](preview.png)
+
 ## What it shows
 - A frosted glass body with an optional animated pearlescent sheen (shader overlay). It has no click or hover actions.
 - On a notched display the pill stretches from the screen edge to just short of the notch. The notch position comes from the real display geometry.

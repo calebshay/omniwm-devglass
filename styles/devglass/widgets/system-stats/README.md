@@ -2,6 +2,8 @@
 
 Two micro-meters (CPU, memory) in the trailing lane of the bar, with a full system popout.
 
+![The system stats widget](preview.png)
+
 ## What it shows
 - Two thin vertical bars that fill with load. Color is `accent`, then `warning` at CPU ≥ 70 % / memory ≥ 85 %, then `error` at CPU ≥ 90 % / memory ≥ 95 %.
 - The tooltip gives the exact CPU and memory percentages.

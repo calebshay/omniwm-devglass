@@ -2,6 +2,8 @@
 
 A glass capsule that starts at the notch's right edge and runs to the screen edge, drawn behind the trailing lane.
 
+![The right pill with the status items](preview.png)
+
 ## What it shows
 - A frosted glass body with an optional animated pearlescent sheen (shader overlay). It has no click or hover actions.
 - It only renders on notched displays; elsewhere it renders nothing (use `lpill`, which spans the whole bar there).

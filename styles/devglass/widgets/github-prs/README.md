@@ -2,6 +2,8 @@
 
 A bar widget showing the number of pull requests in one query, with a popout listing every pull request from all configured queries.
 
+![The GitHub pull requests widget](preview.png)
+
 ## What it shows
 - Bar: a pull-request icon and a count. Accent colour when the count is above zero, warning colour (and `!` for the bar query) when a query failed or no data exists, dimmed when the data is more than 10 minutes old.
 - Popout: a card per query with its title and total, and a "failing" count when CI is failing. Each row shows CI state, title, repo and number, author, draft flag, approvals (or changes requested), lines added/removed, age and one dot per check. Clicking a row opens the pull request on GitHub.

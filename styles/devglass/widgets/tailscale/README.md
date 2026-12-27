@@ -2,6 +2,8 @@
 
 An optional bar widget that shows whether the tailnet is up and opens a popout listing this machine and its peers.
 
+![The Tailscale widget](preview.png)
+
 ## What it shows
 - Bar icon: a network symbol, dimmed while Tailscale is not running. With an exit node active the icon changes to a shield and the node's name is shown in the accent colour. The tooltip gives the state ("Connected", "Tailscale is stopped", "Needs login", "Waiting for admin approval", errors).
 - Popout header: the tailnet name, a button that opens the Tailscale admin console, the status line and a connect/disconnect switch.
