@@ -1,0 +1,15 @@
+return {
+    format = 1,
+    name = "devglass",
+    version = "0.1.0",
+    api = 1,
+    minOmniWM = "0.9.6",
+    author = "Caleb Shay",
+    license = "GPL-2.0-only",
+    title = "Devglass",
+    summary = "Liquid-glass full-width bar and notch island for developers: monospace type, cool slate and cyan, GitHub PRs and coding agents up front.",
+    description = "A full-width glass bar with a notch island, built on Lake. The bar carries workspaces, GitHub pull requests, the current git branch, Focus mode, system stats and a Tailscale or Time Machine status. The island shows music, volume, GitHub alerts, upcoming meetings and the state of coding agents running in Herdr. Several widgets ship small helper programs, which OmniWM asks you to approve.",
+    tags = { "glass", "developer", "monospace", "github", "notch", "herdr", "tailscale", "time-machine" },
+    category = "Full Profile",
+    previews = {},
+}
