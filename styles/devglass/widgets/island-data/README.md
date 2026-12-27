@@ -15,7 +15,7 @@ Data helper (no UI) feeding the Devglass island and bar pills with agent status,
 
 - Runs `herdr-core ls` (on connect, on unknown events and every 60 s) and keeps `herdr-core events --json` running, restarting it with back-off if it ends. Without `herdr-core`, agent status is disabled.
 - Runs `omniwmctl query displays --format json` every 2 s.
-- Reads `shell.luau` (three folders above this widget's folder) and parses the two settings with regular expressions. It never writes it.
+- Reads `shell.luau` three folders above this widget's own folder: with the style installed at `<OmniWM config>/shell/devglass/`, that is your own `<OmniWM config>/shell/shell.luau` (the file OmniWM rewrites when you change settings), not the style's `shell.luau` and parses the two settings with regular expressions. It never writes it.
 - Publishes with `omniwmctl shell set`.
 - Listens on `127.0.0.1` only, on a random port, with a random per-run token (header `X-Island-Token`; otherwise 403). POST endpoints:
   - `/reach` with `{"reach": n}`: the island reports how far it extends past the notch; clamped to 0-600.

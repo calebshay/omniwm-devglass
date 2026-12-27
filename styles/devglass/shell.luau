@@ -1,7 +1,7 @@
 return {
     theme = "devglass",
     scheme = "tonalSpot",
-    leading = { "lpill", "apple-menu", "workspaces", "github-prs", "app-menu", "scratchpads", "island-data", "github-data" },
+    leading = { "lpill", "apple-menu", "workspaces", "github-prs", "app-menu", "scratchpads", "island-data", "github-data", "energy-data" },
     center = { "rpill", "islandgap" },
     trailing = { "focus", "focus-data", "system-stats", "omniwm", "bluetooth", "wifi", "battery-details", "clock" },
     workspaceBar = {
@@ -36,6 +36,7 @@ return {
             { id = "music", widget = "nowplaying" },
             { id = "prs", widget = "github-alerts" },
             { id = "agents", widget = "agents" },
+            { id = "meetings", widget = "meetings" },
         },
     },
     priority = {
