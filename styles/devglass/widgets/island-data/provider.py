@@ -10,12 +10,11 @@
 * Click-through: a loopback HTTP endpoint (published as the shell var agent_ep, port + token) lets the island's
   agent rows raise Herdr (switching OmniWM workspace) and focus that agent's terminal (`herdr-app do agent.focus`).
 
-State goes to the island components through shell vars (`omniwmctl shell set`): agent_state and bright_level.
+State goes to the island components through shell vars (`omniwmctl shell set`): agent_state, agent_ep and island_layout.
 Display geometry (notch edges, frame width per display) is published as display_geometry for the bar pills.
 Agent event history persists in ~/Library/Caches/omniwm-island/state.json so a restart does not
 re-announce things. Protocol with OmniWM is JSON Lines on stdin/stdout; we only exit when stdin closes.
 """
-import ctypes
 import atexit
 import json
 import os
@@ -286,35 +285,6 @@ def start_server():
     publish_text("agent_ep", json.dumps({"port": server.server_address[1], "token": token}, separators=(",", ":")))
 
 
-# ---- Display brightness ----------------------------------------------------------------------------------------
-# OmniWM's own brightness value only refreshes at certain moments (not after the hardware keys), so the island
-# HUD reads it here: DisplayServicesGetBrightness is a read-only call (macOS private framework, the one System
-# Settings uses). Published as the shell var bright_level (whole percent) whenever it changes.
-
-def brightness_loop():
-    try:
-        ds = ctypes.CDLL("/System/Library/PrivateFrameworks/DisplayServices.framework/DisplayServices")
-        cg = ctypes.CDLL("/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics")
-        cg.CGMainDisplayID.restype = ctypes.c_uint32
-        ds.DisplayServicesGetBrightness.argtypes = [ctypes.c_uint32, ctypes.POINTER(ctypes.c_float)]
-        ds.DisplayServicesGetBrightness.restype = ctypes.c_int
-    except (OSError, AttributeError) as exc:
-        log("brightness unavailable:", exc)
-        return
-    last = None
-    while True:
-        value = ctypes.c_float(-1)
-        try:
-            if ds.DisplayServicesGetBrightness(cg.CGMainDisplayID(), ctypes.byref(value)) == 0 and value.value >= 0:
-                percent = int(round(value.value * 100))
-                if percent != last:
-                    last = percent
-                    publish("bright_level", {"v": percent, "t": time.time(), "items": []})
-        except Exception as exc:  # noqa: BLE001
-            log("brightness read failed:", exc)
-        time.sleep(0.25)
-
-
 # ---- Island layout ---------------------------------------------------------------------------------------------
 # The bar pills (lpill, rpill, islandgap) size themselves around the compact island but cannot read another widget's
 # settings, so the two island settings that decide that spacing are republished here as the shell var island_layout
@@ -439,7 +409,6 @@ def guarded(fn, name):
 
 def main():
     load_state()
-    threading.Thread(target=brightness_loop, daemon=True).start()
     threading.Thread(target=layout_loop, daemon=True).start()
     threading.Thread(target=display_loop, daemon=True).start()
     atexit.register(stop_events)

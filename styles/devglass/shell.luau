@@ -1,7 +1,7 @@
 return {
     theme = "devglass",
     scheme = "tonalSpot",
-    leading = { "lpill", "apple-menu", "workspaces", "github-prs", "app-menu", "scratchpads", "island-data", "github-data", "keys" },
+    leading = { "lpill", "apple-menu", "workspaces", "github-prs", "app-menu", "scratchpads", "island-data", "github-data" },
     center = { "rpill", "islandgap" },
     trailing = { "focus", "focus-data", "system-stats", "omniwm", "bluetooth", "wifi", "battery-details", "clock" },
     workspaceBar = {
