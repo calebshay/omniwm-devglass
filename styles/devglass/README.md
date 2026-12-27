@@ -34,7 +34,7 @@ Some widgets are optional and are not placed in the bar by default. To use Tails
 
 ### Programs
 
-Widgets ending in `-data`, plus `scratchpad-reveal`, ship a small Python helper (`provider.py`) that OmniWM runs. The helpers run local commands, read local files, or serve a loopback endpoint on `127.0.0.1` for the widget's own buttons. The GitHub helper runs your signed-in `gh` CLI, which contacts GitHub. Read them before approving; OmniWM asks again for every version.
+Widgets ending in `-data`, plus `scratchpad-reveal` and `timer` (which plays the alarm sound), ship a small Python helper (`provider.py`) that OmniWM runs. The helpers run local commands, read local files, or serve a loopback endpoint on `127.0.0.1` for the widget's own buttons. The GitHub helper runs your signed-in `gh` CLI, which contacts GitHub. Read them before approving; OmniWM asks again for every version.
 
 ### Shared libraries
 

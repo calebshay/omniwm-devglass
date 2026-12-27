@@ -57,7 +57,23 @@ local function resume(ctx, timer)
     save(ctx, { name = timer.name, color = timer.color, total = timer.total, endAt = ctx.data.seconds + (timer.paused or timer.total) })
 end
 
-local function clear(ctx) save(ctx, nil) end
+-- Sound: provider.py plays a macOS system sound. Without approval (or with "None") the timer is visual only.
+local function chime(ctx)
+    local options = ctx.instance.options
+    local sound = options.sound or "Glass"
+    if sound == "None" then return end
+    local _, err = omniwm.provider.send("play", { sound = sound, count = options.repeats or 2 })
+    if err then omniwm.log("timer: no alarm sound:", err) end
+end
+
+local function hush()
+    omniwm.provider.send("stop", {})
+end
+
+local function clear(ctx)
+    hush()
+    save(ctx, nil)
+end
 
 -- ---- formatting ------------------------------------------------------------------------------------------------------
 
@@ -243,6 +259,7 @@ local function expanded(ctx)
         timer.ack = true
         timer.done = true
         save(ctx, timer)
+        hush()
     end
     local props = ctx.view.props or {}
     local width = math.max(1, math.min(ctx.view.w or 520, 520) - 48)
@@ -279,7 +296,10 @@ local function activity(ctx)
         local fresh = timer.endAt ~= nil and ctx.data.seconds - timer.endAt < STALE_AFTER
         if not fresh then timer.ack = true end
         save(ctx, timer)
-        if fresh then notice.emit(ctx.instance, "timer") end
+        if fresh then
+            notice.emit(ctx.instance, "timer")
+            chime(ctx)
+        end
     end
     local priority = options.idlePriority or 1
     if current == "running" or current == "paused" then priority = options.runningPriority or 60
