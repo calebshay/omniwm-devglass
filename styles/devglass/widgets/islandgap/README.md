@@ -9,5 +9,5 @@ Nothing. It renders an empty box whose width follows the island's compact-wing l
 - `island-data`, which publishes the display geometry used to detect the notch.
 
 ## Notes
-- Place it after `rpill` in the center lane (as in the shipped `shell.luau`: `rpill`, `islandgap`, `gitbranch`).
+- Place it after `rpill` in the center lane (as in the shipped `shell.luau`: `rpill`, `islandgap`).
 - Lane widths clamp at 0; any extra tightening is handled by `rpill`'s own offset.

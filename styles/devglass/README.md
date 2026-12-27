@@ -10,7 +10,7 @@ Liquid-glass full-width bar and notch island for developers: monospace type, coo
 
 ## What it changes
 
-A full-width, transparent bar made of glass capsules, with a notch island in the middle. The bar shows workspaces (with a badge for Herdr agents waiting on you or working), GitHub pull requests, the git branch of the focused window, scratchpads, Focus mode, system stats and the usual status items. The island is a fork of Lake's: it plays music, shows volume and brightness, GitHub alerts, upcoming meetings from your calendar, and the state of coding agents running in Herdr. Popouts share one glass look.
+A full-width, transparent bar made of glass capsules, with a notch island in the middle. The bar shows workspaces (with a badge for Herdr agents waiting on you or working), GitHub pull requests, scratchpads, Focus mode, system stats and the usual status items. The island is a fork of Lake's: it plays music, shows GitHub alerts, upcoming meetings from your calendar, and the state of coding agents running in Herdr. Popouts share one glass look.
 
 Some widgets are optional and are not placed in the bar by default. Add `tailscale` and `timemachine` to a lane in your `shell.luau` to use them.
 
@@ -25,7 +25,6 @@ Some widgets are optional and are not placed in the bar by default. Add `tailsca
 | Widget | Needs |
 | --- | --- |
 | `github-data`, `github-prs`, `github-alerts` | The [GitHub CLI](https://cli.github.com) signed in with `gh auth login` |
-| `git-data`, `gitbranch` | `git` |
 | `island-data`, `agents` | Herdr (optional): without it the agent counts and click-through are skipped |
 | `meetings` | Calendar access for OmniWM |
 | `focus-data`, `focus` | Full Disk Access for OmniWM: Focus mode is read from macOS files that have no public API |

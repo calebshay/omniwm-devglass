@@ -20,7 +20,7 @@ function render(ctx: Context)
     local height = math.max(16, ctx.data.bar.style.height - 4)
     local wing, tighten = layout.fromVars(ctx)
     local spacer, shift = layout.rightSpacing(wing, tighten)
-    -- islandgap now follows this widget (it only keeps gitbranch clear), so the pill's lane anchor never moves; the whole
+    -- islandgap now follows this widget (it only keeps the notch clear), so the pill's lane anchor never moves; the whole
     -- offset from the notch is this animated dx, and slides in step with the width.
     local offset = spacer - shift + GLOW
     -- Only the part of the tightening that is not a visual shift (dx, below) lengthens the pill; the shift already moves

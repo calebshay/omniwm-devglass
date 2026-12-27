@@ -1,6 +1,6 @@
 # Island data
 
-Data helper (no UI) feeding the Devglass island and bar pills with agent status, display brightness, and layout and display geometry. Consumers: the `agents` widget (`agent_state`, `agent_ep`), `devisland` (`agent_ep`, `island_layout`), `vol-hud` (`bright_level`), and the shared layout/display libraries (`lib/lake/layout.luau`, `lib/lake/display.luau`) used by the island and the bar pills.
+Data helper (no UI) feeding the Devglass island and bar pills with agent status, display brightness, and layout and display geometry. Consumers: the `agents` widget (`agent_state`, `agent_ep`), `devisland` (`agent_ep`, `island_layout`), and the shared layout/display libraries (`lib/lake/layout.luau`, `lib/lake/display.luau`) used by the island and the bar pills.
 
 ## What it publishes
 

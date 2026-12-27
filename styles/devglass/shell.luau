@@ -1,8 +1,8 @@
 return {
     theme = "devglass",
     scheme = "tonalSpot",
-    leading = { "lpill", "apple-menu", "workspaces", "github-prs", "app-menu", "scratchpads", "git-data", "island-data", "github-data", "keys" },
-    center = { "rpill", "islandgap", "gitbranch" },
+    leading = { "lpill", "apple-menu", "workspaces", "github-prs", "app-menu", "scratchpads", "island-data", "github-data", "keys" },
+    center = { "rpill", "islandgap" },
     trailing = { "focus", "focus-data", "system-stats", "omniwm", "bluetooth", "wifi", "battery-details", "clock" },
     workspaceBar = {
         autoHide = false,
@@ -34,7 +34,6 @@ return {
         fullscreen = "hide",
         components = {
             { id = "music", widget = "nowplaying" },
-            { id = "levels", widget = "vol-hud" },
             { id = "prs", widget = "github-alerts" },
             { id = "agents", widget = "agents" },
         },
@@ -63,7 +62,6 @@ return {
         -- Pill sheen (lpill and rpill): sheen = true|false, sheenStrength 0-100, sheenBands 1-6, sheenAngle -90..90, sheenSpeed 0 (static) to 100.
         -- e.g. rpill = { sheenStrength = 40, sheenSpeed = 0 },
         workspaces = { occupiedBackground = false },
-        -- HUD is an alert only: no permanent secondary pill beside the island.
-        devisland = { regions = { "levels:expanded", "prs:expanded", "agents:expanded" } },
+        devisland = { regions = { "prs:expanded", "agents:expanded" } },
     },
 }

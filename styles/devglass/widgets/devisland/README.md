@@ -1,6 +1,6 @@
 # Dev Island
 
-The island root of the devglass style: the notch island that hosts the island components (music, volume and brightness, GitHub alerts, meetings, agents) in compact, peek and expanded views.
+The island root of the devglass style: the notch island that hosts the island components (music, GitHub alerts, meetings, agents) in compact, peek and expanded views.
 
 ## What it shows
 - Compact: the highest-priority component in a wing beside the notch, and a second component in a small side pill.
@@ -19,7 +19,7 @@ The island root of the devglass style: the notch island that hosts the island co
 | `hoverGrace` | number 0–0.4 | 0.12 | Grace time after the pointer leaves |
 | `springResponse` | number 0.1–0.8 | 0.38 | Expansion spring response |
 | `springBounce` | number 0–0.6 | 0.18 | Expansion spring bounce |
-| `regions` | strings | none | Per-component placement, entries like `levels:expanded` (regions: `auto`, `main`, `side`, `expanded`) |
+| `regions` | strings | none | Per-component placement, entries like `prs:expanded` (regions: `auto`, `main`, `side`, `expanded`) |
 | `compactWings` | boolean | true | Off means the island is only the notch at rest |
 | `pillTighten` | number 0–40 | 0 | With wings off, how far the bar pills reach toward the notch |
 | `appearance` | `solid` or `translucent` | `solid` | Island background |
