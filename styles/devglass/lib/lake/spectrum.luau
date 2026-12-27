@@ -83,6 +83,11 @@ function M.layer(ctx: Context, pillWidth: number, height: number)
     if settings.visualizer ~= true then
         return nil
     end
+    -- Low Power Mode: stay off, so the pill is just glass and nothing asks for the audio spectrum.
+    local power = ctx.data.power
+    if power ~= nil and power.lowPower == true then
+        return nil
+    end
     local colW = math.floor(math.max(2, math.min(10, tonumber(settings.vizColumnWidth) or 4)))
     local colGap = math.max(2, math.floor(colW * 0.75 + 0.5))
     local gain = math.max(0.5, math.min(10, tonumber(settings.vizGain) or 3))

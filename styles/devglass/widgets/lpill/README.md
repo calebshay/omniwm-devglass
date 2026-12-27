@@ -60,6 +60,7 @@ is an estimate (see Notes), because a widget cannot read where its neighbours en
 
 ## Notes
 - If no display width is known on a non-notched display, the widget renders nothing.
+- The visualizer switches itself off while macOS Low Power Mode is on (the pill is plain glass) and returns when it is turned off.
 - The visualizer is drawn on notched displays only. On a display without a notch the pill spans the whole bar behind both lanes, so
   there is no end to anchor to.
 - The columns start where the free room starts: `vizLeftOffset` + the width of the workspaces strip + the scratchpads. The strip and
