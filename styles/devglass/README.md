@@ -4,7 +4,9 @@ Liquid-glass full-width bar and notch island for developers: monospace type, coo
 
 ## Previews
 
-None yet.
+![The bar](previews/bar.jpg)
+
+![The expanded island](previews/island.jpg)
 
 ## What it changes
 
