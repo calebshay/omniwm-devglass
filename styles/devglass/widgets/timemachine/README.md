@@ -2,9 +2,11 @@
 
 An optional bar widget that mirrors the macOS Time Machine menu item, with a popout laid out like its menu.
 
-![The Time Machine widget](preview.png)
+![The Time Machine widget](preview.png) ![While a backup runs](preview-running.png)
 
 ![The Time Machine popout](popout.png)
+
+![The popout part way through a backup](popout-running.png)
 
 ## What it shows
 - Bar icon: a clock-arrow symbol. Accent colour (with a percentage) while a backup runs; a warning icon when there is an error, no backup yet, or the newest backup is more than 3 days old. Dimmed when no data is available.

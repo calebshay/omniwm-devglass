@@ -4,6 +4,8 @@ The date and time pill in the trailing lane of the bar, with a calendar popout.
 
 ![The clock widget](preview.png)
 
+![The calendar popout (event details blurred)](popout.png)
+
 ## What it shows
 - Date (in the secondary colour) followed by the time. The widget re-renders every second, so `%S` ticks.
 - Click opens the popout: a calendar by default, or a strftime cheat sheet with live examples when `formatHelp` is on.
