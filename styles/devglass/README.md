@@ -18,6 +18,7 @@ Some widgets are optional and are not placed in the bar by default. To use Tails
 
 - Click the island to expand it, hover for a preview, Escape or an outside click to close it.
 - Pill sheen: `sheen`, `sheenStrength`, `sheenBands`, `sheenAngle` and `sheenSpeed` on `lpill` and `rpill`.
+- Audio visualizer: `visualizer` on `lpill` (needs System Audio Recording permission), with `vizColor`, `vizTrail`, `vizGain`, `vizColumnWidth`, `vizOrder`, `vizLook` and `vizLeftOffset`.
 - Meetings, Timer, GitHub alerts, Music and Agents have their own options in the island's settings.
 
 ### What each widget needs

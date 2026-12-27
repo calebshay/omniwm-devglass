@@ -1,5 +1,57 @@
 return {
     options = {
+        visualizer = {
+            type = "boolean",
+            title = "Audio visualizer",
+            default = false,
+        },
+        vizColor = {
+            type = "choice",
+            title = "Visualizer color",
+            default = "accent",
+            choices = { "accent", "foreground", "green", "orange", "purple", "pink", "red" },
+        },
+        vizTrail = {
+            type = "boolean",
+            title = "Visualizer falling trail",
+            default = false,
+        },
+        vizLeftOffset = {
+            type = "number",
+            title = "Visualizer left offset (pt)",
+            default = 133,
+            min = 0,
+            max = 400,
+            step = 1,
+        },
+        vizGain = {
+            type = "number",
+            title = "Visualizer gain",
+            default = 3,
+            min = 0.5,
+            max = 10,
+            step = 0.5,
+        },
+        vizColumnWidth = {
+            type = "number",
+            title = "Visualizer column width",
+            default = 4,
+            min = 2,
+            max = 10,
+            step = 1,
+        },
+        vizOrder = {
+            type = "choice",
+            title = "Visualizer frequency order",
+            default = "low_to_high",
+            choices = { "low_to_high", "high_to_low", "bass_in_middle", "bass_at_edges" },
+        },
+        vizLook = {
+            type = "choice",
+            title = "Visualizer look",
+            default = "smooth",
+            choices = { "smooth", "bars" },
+        },
         sheen = {
             type = "boolean",
             title = "Sheen overlay",
