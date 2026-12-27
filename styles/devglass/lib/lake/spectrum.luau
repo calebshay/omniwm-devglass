@@ -1,7 +1,7 @@
--- Audio visualizer layer for lpill: glass columns bound to the system audio spectrum (updated natively at 30 Hz, no Luau
--- re-render), drawn inside lpill's stack so nothing shows until audio plays. Needs System Audio Recording permission.
+-- Audio visualizer layer for devglass-lpill: glass columns bound to the system audio spectrum (updated natively at 30 Hz, no Luau
+-- re-render), drawn inside devglass-lpill's stack so nothing shows until audio plays. Needs System Audio Recording permission.
 --
--- The right end comes from lpill's own geometry (the notch position), so it lands the same distance inside the pill in every
+-- The right end comes from devglass-lpill's own geometry (the notch position), so it lands the same distance inside the pill in every
 -- window state. bar.workspacesRoom is no use for that: it is global to the bar and moves with the trailing lane's contents.
 -- Only the left start is estimated: where the free space begins = fixed left chrome (Apple/app menu buttons, gaps) + the
 -- workspaces strip + the scratchpads. The strip estimate mirrors default/widgets/workspaces (pills indicator, labels on); the
@@ -76,8 +76,8 @@ end
 local M = {}
 
 
--- Returns the glass layers (the columns, plus the falling trail behind them when enabled) for lpill to draw, or nil when disabled, on a display without a notch, or when there is no
--- room. `pillWidth` is lpill's width.
+-- Returns the glass layers (the columns, plus the falling trail behind them when enabled) for devglass-lpill to draw, or nil when disabled, on a display without a notch, or when there is no
+-- room. `pillWidth` is devglass-lpill's width.
 function M.layer(ctx: Context, pillWidth: number, height: number)
     local settings = ctx.data.settings or {}
     if settings.visualizer ~= true then

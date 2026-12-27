@@ -1,6 +1,6 @@
--- Per-display geometry for the bar pills (lpill, rpill, islandgap).
+-- Per-display geometry for the bar pills (devglass-lpill, devglass-rpill, devglass-islandgap).
 -- Bar widgets cannot see the island (ctx.data.island is nil for them) and ctx.data.system.displays carries only pixel
--- size and refresh rate, no names or notch. island-data/provider.py therefore publishes the real geometry from
+-- size and refresh rate, no names or notch. devglass-island-data/provider.py therefore publishes the real geometry from
 -- `omniwmctl query displays` as the shell var display_geometry, JSON keyed by display id, uuid and name:
 --   { ["display:1"] = { w = <frame width, points>, ns = <notch start, points from the left edge>, ne = <notch end> }, ... }
 -- (ns/ne are absent on displays without a notch). forBar returns this bar's display as

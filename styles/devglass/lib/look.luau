@@ -15,7 +15,7 @@ local function text(props)
 end
 
 -- Herdr agent badge on the workspace that holds Herdr: amber count of agents waiting on you, else green count of
--- agents working, nothing when idle. Numbers come from island-data (shell var agent_state). Skipped on the focused
+-- agents working, nothing when idle. Numbers come from devglass-island-data (shell var agent_state). Skipped on the focused
 -- workspace, where the agents are already in front of you.
 local HERDR_BUNDLE = "dev.herdr.app"
 local AMBER, GREEN = "#fbbf24", "#86efac"

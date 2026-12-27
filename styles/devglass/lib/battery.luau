@@ -109,7 +109,7 @@ function battery.content(ctx, width: number?, m)
         end
         rows[#rows + 1] = look.group(details)
     end
-    -- Apps using significant energy (provider energy-data, shell var energy_apps), like the native battery menu.
+    -- Apps using significant energy (provider devglass-energy-data, shell var energy_apps), like the native battery menu.
     local raw = ctx.data.vars and ctx.data.vars.energy_apps
     local apps = if type(raw) == "string" then json.decode(raw) else nil
     if type(apps) == "table" and #apps > 0 then
