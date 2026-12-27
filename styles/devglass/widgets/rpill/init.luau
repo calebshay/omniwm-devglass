@@ -32,6 +32,6 @@ function render(ctx: Context)
         ui.glass{ key = "rpill", blend = 10, blurRadius = 10, saturation = 1.5, fill = "foreground/0.07", shadowRadius = 4,
             align = "leading", dx = offset, w = width, h = height, animate = glide,
             ui.shape{ key = "rpill-shape", w = width, h = height, radius = height / 2, animate = glide } },
-        ui.box{ align = "leading", dx = offset, w = width, h = height, animate = glide,
+        ui.stack{ align = "leading", dx = offset, w = width, h = height, animate = glide,
             sheen.overlay(ctx, sheenAsset, "rpill-sheen", width, height) } }
 end

@@ -192,7 +192,7 @@ function popout(ctx: Context)
         if #list * ROW > LIMIT then
             box.h, box.scroll = LIMIT, true
         end
-        for _, entry in list do
+        for _, entry in ipairs(list) do -- ipairs: `list` also holds w/gap/center, which are not rows
             box[#box + 1] = entry
         end
         rows[#rows + 1] = look.group({ w = width, ui.column(box) })

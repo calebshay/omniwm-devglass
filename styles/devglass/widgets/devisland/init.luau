@@ -100,7 +100,7 @@ function render(ctx)
             fill = if hidden then "#00000001"
                 else if preferences.value(ctx, "appearance") == "solid" then preferences.color(ctx, "backgroundColor") else nil,
             material = if not hidden and preferences.value(ctx, "appearance") == "translucent" then "ultraThin" else nil,
-            radius = radius, color = "#ffffff",
+            radius = radius,
             accepts = if primary and #accepts > 0 then accepts else nil,
             onDropHover = if primary and #accepts > 0 then function() end else nil,
             animate = anim,
