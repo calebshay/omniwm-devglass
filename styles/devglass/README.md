@@ -44,4 +44,6 @@ The style ships its own copies of `lib/look`, `lib/glass`, `lib/sheen`, `lib/lak
 
 GPL-2.0-only, see [LICENSE](../../LICENSE).
 
+Design credits: the Timer follows the design of the timer in [Atoll](https://github.com/Ebullioscopic/Atoll) by Ebullioscopic, and the GitHub pull requests widget is inspired by [PullBar](https://github.com/menubar-apps/PullBar) by menubar-apps. Neither project's code is used.
+
 Derived from the [Lake](https://github.com/OmniNull/OmniWM/tree/main/styles/lake) style by OmniNull, GPL-2.0-only. The island root, `lib/lake/` and several widgets started as Lake's files and carry its licence.

@@ -1,5 +1,6 @@
--- A single timer for the island, in the spirit of Atoll's. Wings and peek only show the countdown (and the name);
--- every control lives in the expanded view, because a click on the wings or the peek expands the island anyway.
+-- A single timer for the island. The design (setter, presets, ring and countdown) follows the timer in Atoll
+-- (https://github.com/Ebullioscopic/Atoll); this is an independent implementation, no Atoll code is used.
+-- Wings and peek only show the countdown (and the name); every control lives in the expanded view, because a click on the wings or the peek expands the island anyway.
 -- State is kept in omniwm.store so a running or paused timer survives a restart:
 --   { name?, color, total, endAt? (epoch, running), paused? (seconds left, paused), done?, ack? }
 local notice = require("../lib/lake/services/notice")

@@ -19,6 +19,9 @@ A bar widget showing the number of pull requests in one query, with a popout lis
 | --- | --- | --- | --- |
 | `bar` | string (max 60) | empty | Query shown in the bar, matched by its title or key from `github-data.toml`. Empty or unknown uses the first query. |
 
+## Credits
+- The idea of keeping your GitHub pull requests one glance away in the bar comes from [PullBar](https://github.com/menubar-apps/PullBar) by menubar-apps. This is an independent implementation for OmniWM; no PullBar code was used.
+
 ## Needs
 - The `github-data` widget, in a bar lane, fetches the data. This widget makes no GitHub calls and needs no token itself.
 - The GitHub CLI signed in with `gh auth login` (used by `github-data`).

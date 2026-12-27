@@ -25,6 +25,9 @@ An island component (views: compact, peek, expanded) with one timer at a time, i
 | `preset2Name`, `preset2Minutes`, `preset2Color` | string, number 1–180, string | Break, 5, `#4ade80` | Second preset |
 | `preset3Name`, `preset3Minutes`, `preset3Color` | string, number 1–180, string | Deep Work, 45, `#c084fc` | Third preset |
 
+## Credits
+- The design (the hour, minute and second setter with Start and Reset, the preset list with Focus, Break and Deep Work, and the ring-and-countdown running state) follows the timer in [Atoll](https://github.com/Ebullioscopic/Atoll) by Ebullioscopic ([getatoll.app](https://getatoll.app)). This is an independent implementation for OmniWM; no Atoll code was used.
+
 ## Needs
 - Nothing: no helper program, no permissions and no network.
 
